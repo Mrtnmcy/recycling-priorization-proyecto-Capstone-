@@ -1,0 +1,47 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+REGIONES = ['Antofagasta', 'Coquimbo', 'Valparaíso',
+"Libertador Gral. Bernardo O'Higgins", 'Maule', 'Biobío',
+'Metropolitana de Santiago','Los Ríos', 'Arica y Parinacota', 'Ñuble']
+
+COMUNAS = ["Arica", "Antofagasta", "Coquimbo", "La Serena", "Concón", "Viña del Mar",
+"Buin", "Calera de Tango", "Cerrillos", "Cerro Navia", "Colina", "Conchalí",
+"Curacaví", "El Bosque", "Estación Central", "Independencia", "La Cisterna",
+"La Florida", "La Granja", "La Pintana", "La Reina", "Lampa", "Lo Espejo",
+"Macul", "Maipú", "María Pinto", "Melipilla", "Ñuñoa", "Padre Hurtado",
+"Paine", "Pedro Aguirre Cerda", "Peñalolén", "Pirque", "Providencia",
+"Pudahuel", "Puente Alto", "Quinta Normal", "Renca", "San Bernardo",
+"San Joaquín", "San Miguel", "San Ramón", "Santiago", "Talagante",
+"Vitacura", "Rancagua", "San Fernando", "Curicó", "Talca", "Chillán",
+"Concepción", "Coronel", "Hualpén", "San Pedro de la Paz", "Talcahuano",
+"Valdivia"]
+
+SOLIDOS2024 = None # ubicacion del dato, cenusarada
+EDUCACION2024 = None # ubicacion del dato, censurada
+INGRESOS2024 = None # ubicacion del dato, censuarada
+POBLACION2024 = None # ubicacion del dat, censurada
+SOLIDOSCOLS = [] # Lista de columnas a usar, censurada
+EDUCACIONCOLS = [] # Lista de columnas a usar, censurada
+INGRESOSCOLS = [] # Lista de columnas a usar, censurada
+
+solidos_2024_df = pd.read_excel(SOLIDOS2024, sheet_name="Datos", usecols = SOLIDOSCOLS)
+educacion_2024_df = pd.read_excel(EDUCACION2024, sheet_name="4", skiprows=[0,1,2])
+ingresos_2024_df = pd.read_excel(INGRESOS2024, skiprows=[0,1])
+poblacion_2024_df = pd.read_excel(POBLACION2024, sheet_name="2", skiprows=[0,1,2])
+
+ingresos_2024_df.rename(columns={"CODIGO":"CUT","MUNICIPIO":"comuna", "2024":"ingreso_2024_miles"}, inplace = True)
+educacion_2024_df.rename(columns={"Comuna":"comuna", "Código comuna":"CUT", "Región":"region", 
+"Provincia":"provincia", "Años de escolaridad promedio":"educación_promedio"},
+inplace = True)
+educacion_2024_df.drop(educacion_2024_df.tail(2).index, inplace = True)
+poblacion_2024_df.drop(poblacion_2024_df.tail(2).index, inplace = True)
+educacion_2024_df = educacion_2024_df[(educacion_2024_df["Sexo"] == "Total Comuna") \
+& (educacion_2024_df["region"] != "País")]
+poblacion_2024_df = poblacion_2024_df[(poblacion_2024_df["Región"] != "País")]
+
+educacion_2024_df = educacion_2024_df.drop(columns = EDUCACIONCOLS)
+ingresos_2024_df = ingresos_2024_df.drop(columns=INGRESOSCOLS)
+
+

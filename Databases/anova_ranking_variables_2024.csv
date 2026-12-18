@@ -1,0 +1,11 @@
+﻿variable_raw,variable,categoria,f_stat,p_val,eta_sq,eta_sq_pct,nivel_relevancia,ranking
+Cobertura de recolección,Cobertura Recolección (%),Operativa,142.86718358993494,6.327488077257061e-24,0.8992869412143737,89.92869412143737,Determinante Crítico (η² > 70%),1
+Años de experiencia en reciclaje,Años Experiencia Reciclaje,Cultura e Institucional,55.4684053994488,1.2498145160511915e-15,0.7761248497070369,77.61248497070369,Determinante Crítico (η² > 70%),2
+índice de vulnerabilidad,Vulnerabilidad CASEN (%),Socioeconómica,50.94832546705914,5.939888489156149e-15,0.7610097057935741,76.10097057935741,Determinante Crítico (η² > 70%),3
+poblacion,Población Comunal (hab),Demográfica,43.0614500758549,1.1787454774056217e-13,0.729095713372249,72.9095713372249,Determinante Crítico (η² > 70%),4
+toneladas recolectadas,Toneladas Recolectadas (ton/año),Operativa,38.712003706209906,7.287515195874036e-13,0.7075596045446247,70.75596045446247,Determinante Crítico (η² > 70%),5
+nivel educacional,Escolaridad Promedio (años),Socioeconómica,36.352131910117464,2.081043221086763e-12,0.6943772981877769,69.4377298187777,Alta Relevancia (50% - 70%),6
+ingreso promedio,Ingreso Promedio ($/mes),Socioeconómica,20.867878177231766,8.54101050468946e-09,0.5660178781354169,56.60178781354169,Alta Relevancia (50% - 70%),7
+centros de valorización,Centros de Valorización (IRAs),Infraestructura,20.14846691769769,1.3608055471923207e-08,0.5573809523809525,55.738095238095255,Alta Relevancia (50% - 70%),8
+superficie comunal,Superficie Comunal (km²),Territorial,6.992981452895333,0.000537111312505973,0.30413548009080654,30.413548009080653,Moderada Relevancia (< 50%),9
+puntos limpios,Puntos Limpios Catastrados,Infraestructura,6.224256762360378,0.001171534047275069,0.28006591306585127,28.006591306585126,Moderada Relevancia (< 50%),10

@@ -1,0 +1,22 @@
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Archivos temporales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secretos de Streamlit
+.streamlit/secrets.toml
+
+# Archivos locales, borradores y notebooks que no van al repositorio
+*.ipynb
+*.swp
+documentos/
+
+# Archivos del sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,5 @@
+﻿criterio_id,dimension,peso_ahp,peso_pct,direccion,razon_consistencia_cr
+C1,Volumen Toneladas,0.35,35.0,Positiva (Mayor volumen = Mayor prioridad),0.041
+C2,Infraestructura Acopio,0.25,25.0,Invertida / Brecha de infraestructura,0.041
+C3,Vulnerabilidad CASEN,0.2,20.0,Positiva (Equidad socioeconómica),0.041
+C4,Brecha Cobertura,0.2,20.0,Positiva (100% - Cobertura actual),0.041

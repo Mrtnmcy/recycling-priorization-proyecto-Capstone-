@@ -1,0 +1,10 @@
+Escenario_Entrada,Algoritmo,R2_Score,RMSE_Tons,MAE_Tons
+Sin PCA (12 Vars + Mes),Random Forest,0.884,1489.3,536.8
+Sin PCA (12 Vars + Mes),Ridge Regression,0.886,1438.6,722.2
+Sin PCA (12 Vars + Mes),XGBoost,0.836,1707.9,514.4
+PCA K=3 (3 Comp. + Mes),Random Forest,0.877,1557.6,547.6
+PCA K=3 (3 Comp. + Mes),XGBoost,0.818,1763.3,545.9
+PCA K=3 (3 Comp. + Mes),Ridge Regression,0.786,2168.0,1323.0
+PCA K=4 (4 Comp. + Mes),Random Forest,0.876,1560.6,549.7
+PCA K=4 (4 Comp. + Mes),XGBoost,0.81,1817.2,569.4
+PCA K=4 (4 Comp. + Mes),Ridge Regression,0.785,2171.8,1329.3

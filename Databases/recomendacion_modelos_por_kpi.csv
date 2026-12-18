@@ -1,0 +1,5 @@
+kpi_codigo,kpi,modelo_optimo,wmape_sarimax,wmape_var,r2_sarimax,r2_var,fundamento_tecnico
+KPI 3,Toneladas Recolectadas (ton/mes),S/ARIMAX,0.59%,4.94%,0.984,-0.233,Fuerte estacionalidad anual (s=12) con picos en dic/mar. Las variables exógenas (cobertura y puntos limpios) aportan predictibilidad directa.
+KPI 1,Participación de Hogares (%),S/ARIMAX,0.03%,4.09%,1.000,-1.546,Evolución inercial y suave con tendencia al alza impulsada por metas de cobertura; el componente autorregresivo univariado con exógenas minimiza el error.
+KPI 2,Tasa de Captura EyE (%),VAR / Sistema Interdependiente,0.50%,2.01%,-0.609,-26.608,Indicador de cociente sistémico que co-evoluciona con la participación y las toneladas; VAR captura bucles de retroalimentación multivariada.
+KPI 4,Cumplimiento Metas REP (%),VAR / Sistema Interdependiente,0.37%,1.40%,-175.310,-2536.121,Métrica institucional derivada directamente de la tasa de captura frente a la cuota anual legal; se modela mejor como consecuencia del sistema completo.

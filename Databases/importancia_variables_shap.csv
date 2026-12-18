@@ -1,0 +1,14 @@
+Ranking,Variable Socioambiental / Operativa,Contribución SHAP (%),Impacto Medio SHAP,Importancia Gini (%),Categoría de Variable,porcentaje
+1,Estacionalidad (Mes de Análisis),"18,81%","116,2 ton/mes","44,32%",Temporal / Demanda,18.81
+2,Población Comunal,"17,12%","105,7 ton/mes","12,75%",Demográfica / Escala,17.12
+3,Puntos Limpios (Dotación de Acopio),"9,09%","56,1 ton/mes","5,60%",Infraestructura Física,9.09
+4,Superficie Comunal (km²),"8,46%","52,2 ton/mes","5,93%",Geográfica / Territorial,8.46
+5,Índice de Vulnerabilidad (CASEN % Pobreza),"7,93%","49,0 ton/mes","4,94%",Socioeconómica,7.93
+6,Escolaridad Promedio (Nivel Educacional),"7,45%","46,0 ton/mes","4,14%",Social / Educación,7.45
+7,Ingreso Promedio ($),"6,47%","39,9 ton/mes","5,25%",Socioeconómica,6.47
+8,Centros de Valorización (IRAs),"6,41%","39,6 ton/mes","4,21%",Infraestructura Física,6.41
+9,Cobertura de Recolección (%),"5,63%","34,7 ton/mes","3,45%",Operativa / Servicio,5.63
+10,Programas de Educación Ambiental,"5,37%","33,2 ton/mes","4,78%",Experiencia / Cultura,5.37
+11,Años de Experiencia en Reciclaje,"5,37%","33,2 ton/mes","3,44%",Experiencia / Trayectoria,5.37
+12,Certificación Ambiental SCAM,"1,70%","10,5 ton/mes","1,19%",Institucional,1.7
+13,Ruralidad (Urbano / Rural),"0,20%","1,2 ton/mes","0,01%",Geográfica,0.2

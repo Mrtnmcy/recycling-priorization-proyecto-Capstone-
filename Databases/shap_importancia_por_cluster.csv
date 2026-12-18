@@ -1,0 +1,53 @@
+cluster_id,cluster_nombre,cluster_corto,variable_raw,variable,impacto_medio_shap_abs,impacto_medio_shap_dir,porcentaje_contribucion
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,poblacion,Población Comunal,690.7156260607695,-438.62519311987484,9.186955244843093
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,superficie comunal,Superficie Comunal (km²),823.2395102292364,-560.6561673591711,10.949606829362711
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,ruralidad_encoded,Ruralidad (Urbano/Rural),11.215238811373888,-11.072504581304873,0.14916977860763525
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,ingreso promedio,Ingreso Promedio ($),761.4102856018125,-484.01776684905724,10.127238986441608
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,índice de vulnerabilidad,Vulnerabilidad CASEN (%),523.2979533215662,-429.11566950979704,6.960194174701138
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,nivel educacional,Escolaridad (Años),379.0809160606075,-292.59468634528605,5.042016248980186
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,Años de experiencia en reciclaje,Experiencia Reciclaje (Años),283.48548769803847,-233.2024445116572,3.7705365128300463
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,certificacion_encoded,Certificación SCAM,112.76800231678969,-84.07615823743518,1.4998858448347334
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,Programas de educación ambiental,Educación Ambiental,402.17387565285384,-326.0365746264254,5.349167235928137
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,Cobertura de recolección,Cobertura Recolección (%),680.4406555740384,-435.2117179485839,9.05029163040884
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,puntos limpios,Puntos Limpios,1015.5235505751958,-606.1186933383387,13.507106336114155
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,centros de valorización,Centros Valorización (IRAs),771.376909755985,-502.9391208419284,10.259801399382443
+0,Cluster 0: Urbanas Tradicionales (35 comunas),C0: Urbanas Tradicionales,mes,Estacionalidad (Mes),1063.7109885587904,-611.8264706847982,14.148029777565277
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,poblacion,Población Comunal,562.100082498309,-470.6506680396613,7.956870148792033
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,superficie comunal,Superficie Comunal (km²),718.9904763893122,-508.11044462494857,10.177749544922175
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,ruralidad_encoded,Ruralidad (Urbano/Rural),0.7027670146810913,-0.7027670146810913,0.009948096530813959
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,ingreso promedio,Ingreso Promedio ($),661.8454759255826,-558.4860120971857,9.368827143911988
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,índice de vulnerabilidad,Vulnerabilidad CASEN (%),558.2320858009944,-433.13261372326747,7.902116291934911
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,nivel educacional,Escolaridad (Años),382.74181310895176,-268.927526792717,5.4179442455967255
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,Años de experiencia en reciclaje,Experiencia Reciclaje (Años),308.3349127103278,-240.25409891447498,4.364669102824024
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,certificacion_encoded,Certificación SCAM,97.16056916899564,-89.96811323828486,1.3753672282422245
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,Programas de educación ambiental,Educación Ambiental,262.83011705157395,-221.80474046206908,3.7205209137777993
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,Cobertura de recolección,Cobertura Recolección (%),691.7571728666774,-499.8153530985686,9.792245492175665
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,puntos limpios,Puntos Limpios,933.2731888685672,-729.697578678088,13.211052281243157
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,centros de valorización,Centros Valorización (IRAs),784.467654391032,-521.7048493750422,11.10461901050457
+1,Cluster 1: Megapobladas / Alta Generación (6 comunas),C1: Megapobladas,mes,Estacionalidad (Mes),1101.9001882215123,-755.8252821176842,15.598070499543915
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,poblacion,Población Comunal,545.4226484361418,-82.31018752995587,2.6243788462378124
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,superficie comunal,Superficie Comunal (km²),2789.142521606382,2118.5240121943334,13.420356954068035
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,ruralidad_encoded,Ruralidad (Urbano/Rural),0.0,0.0,0.0
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,ingreso promedio,Ingreso Promedio ($),439.91925940554376,-99.08637004316385,2.116734245904137
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,índice de vulnerabilidad,Vulnerabilidad CASEN (%),1519.1983075255994,1121.591118195244,7.309839283245795
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,nivel educacional,Escolaridad (Años),800.5975099086068,491.7897823336452,3.8521890782846895
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,Años de experiencia en reciclaje,Experiencia Reciclaje (Años),542.7938304061437,334.9394204546964,2.6117299134362195
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,certificacion_encoded,Certificación SCAM,76.4322581434692,-22.64860618126036,0.36776470873925055
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,Programas de educación ambiental,Educación Ambiental,163.7867087565804,-59.40765289009657,0.7880831039710825
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,Cobertura de recolección,Cobertura Recolección (%),2522.3015951256816,1893.2101783485953,12.136413786738341
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,puntos limpios,Puntos Limpios,1319.3734510321844,510.27188477777736,6.348353492662195
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,centros de valorización,Centros Valorización (IRAs),4890.01677422089,4122.423844471814,23.52901298985183
+2,Cluster 2: Altos Ingresos / Alta Infraestructura (6 comunas),C2: Altos Ingresos,mes,Estacionalidad (Mes),5173.938653431496,4114.896300969462,24.89514359686061
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,poblacion,Población Comunal,597.4972026219326,-444.6454843505122,1.2355143672001971
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,superficie comunal,Superficie Comunal (km²),10932.369194059564,9056.338221688671,22.606129614541594
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,ruralidad_encoded,Ruralidad (Urbano/Rural),67.07120081583298,-67.07120081583298,0.13869091247572876
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,ingreso promedio,Ingreso Promedio ($),1437.0536107363846,35.082756889217706,2.971562669599934
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,índice de vulnerabilidad,Vulnerabilidad CASEN (%),541.8418132200906,-420.2044786922293,1.1204292539706255
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,nivel educacional,Escolaridad (Años),463.5363514915112,-235.42911662198253,0.9585079553078732
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,Años de experiencia en reciclaje,Experiencia Reciclaje (Años),255.05451933850946,-176.97741406890407,0.5274058550889382
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,certificacion_encoded,Certificación SCAM,185.66963128262822,-83.83111654894329,0.3839306627642941
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,Programas de educación ambiental,Educación Ambiental,308.7546757667658,-182.242621827093,0.6384479059920454
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,Cobertura de recolección,Cobertura Recolección (%),9768.164796605213,8316.207939936769,20.198768955612046
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,puntos limpios,Puntos Limpios,1253.155843729769,-439.6388820939512,2.5912958964072326
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,centros de valorización,Centros Valorización (IRAs),2352.443498024607,910.678606348858,4.864420665204635
+3,Cluster 3: Periféricas / Desafío Logístico (5 comunas),C3: Periféricas,mes,Estacionalidad (Mes),20197.586336153683,17811.65831300483,41.764895285834854
