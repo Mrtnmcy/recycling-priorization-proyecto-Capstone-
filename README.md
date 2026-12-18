@@ -14,9 +14,11 @@ Plataforma analítica desarrollada en Streamlit para apoyar la toma de decisione
    .venv\Scripts\activate
 
 2. Instalar dependencias:
+   ```bash
     pip install -r requirements.txt
 
-3. Ejecutar la aplicación:
+4. Ejecutar la aplicación:
+   ```bash
     streamlit run Dashboard/app.py
 
 
